@@ -459,7 +459,7 @@
   .tech-wrap {
     margin-top: 50px;
     text-align: center;
-    direction: ltr;
+    direction: rtl;
   }
   .tech-toggle {
     background: transparent;
@@ -472,7 +472,8 @@
   }
   .tech-panel {
     display: none;
-    text-align: left;
+    text-align: right;
+    direction: rtl;
     background: #1e293b;
     color: #f8fafc;
     border-radius: 16px;
@@ -599,40 +600,40 @@
   <div id="wizardSection" style="display:none;"></div>
 
   <div class="tech-wrap">
-    <button type="button" class="tech-toggle" data-action="toggle-tech">🔧 Панель техника (TAP / Outlook / WhatsApp)</button>
+    <button type="button" class="tech-toggle" data-action="toggle-tech">🔧 פאנל טכנאי (TAP / Outlook / WhatsApp)</button>
     <div id="techPanel" class="tech-panel">
-      <h3 style="margin:0 0 12px; color:#38bdf8;">Генератор персональной ссылки и сообщения клиенту</h3>
+      <h3 style="margin:0 0 12px; color:#38bdf8;">מחולל קישור אישי והודעת התקנה ללקוח</h3>
       <div class="tech-grid">
         <div>
-          <label>Email клиента (Microsoft 365):</label>
-          <input type="email" id="tEmail" placeholder="user@company.co.il">
+          <label>כתובת מייל של הלקוח (Microsoft 365):</label>
+          <input type="email" id="tEmail" placeholder="user@company.co.il" style="direction:ltr; text-align:left;">
         </div>
         <div>
-          <label>Временный код TAP (на 60 мин):</label>
-          <input type="text" id="tTap" placeholder="Например: 84920194">
+          <label>קוד גישה זמני TAP (לתוקף 60 דקות):</label>
+          <input type="text" id="tTap" placeholder="לדוגמה: 84920194" style="direction:ltr; text-align:left;">
         </div>
         <div>
-          <label>Телефон клиента для WhatsApp (необяз.):</label>
-          <input type="text" id="tPhone" placeholder="054-1234567">
+          <label>טלפון הלקוח ל-WhatsApp (אופציונלי):</label>
+          <input type="text" id="tPhone" placeholder="054-1234567" style="direction:ltr; text-align:left;">
         </div>
         <div>
-          <label>Что нужно настроить клиенту:</label>
+          <label>מה להגדיר עבור הלקוח:</label>
           <select id="tMode">
-            <option value="all">Полный комплект (2FA Authenticator + Почта Outlook)</option>
-            <option value="2fa">Только 2FA (Microsoft Authenticator)</option>
-            <option value="outlook">Только почта Microsoft Outlook на телефоне</option>
+            <option value="all">ערכה מלאה (אימות דו-שלבי Authenticator + מייל Outlook)</option>
+            <option value="2fa">אימות דו-שלבי בלבד (Microsoft Authenticator)</option>
+            <option value="outlook">הגדרת מייל Microsoft Outlook בטלפון בלבד</option>
           </select>
         </div>
       </div>
-      <label>Готовое сообщение на иврите (со ссылкой и скачиванием):</label>
+      <label>הודעה מוכנה לשליחה (כולל קישור אישי וקישורי הורדה):</label>
       <textarea id="tOut" rows="8" dir="rtl"></textarea>
       <div class="tech-btns">
-        <button type="button" style="background:#38bdf8; color:#0f172a;" data-action="copy-msg">📋 Скопировать сообщение</button>
-        <button type="button" style="background:#22c55e; color:#0f172a;" data-action="send-wa">💬 Отправить в WhatsApp</button>
-        <button type="button" style="background:#f59e0b; color:#0f172a;" data-action="preview-client">👁️ Проверить глазами клиента</button>
+        <button type="button" style="background:#38bdf8; color:#0f172a;" data-action="copy-msg">📋 העתק הודעה</button>
+        <button type="button" style="background:#22c55e; color:#0f172a;" data-action="send-wa">💬 שלח ב-WhatsApp</button>
+        <button type="button" style="background:#f59e0b; color:#0f172a;" data-action="preview-client">👁️ תצוגה מקדימה כפי שהלקוח רואה</button>
       </div>
       <div style="margin-top:14px; padding-top:12px; border-top:1px solid #334155; font-size:13px;">
-        <strong>Быстрое копирование прямых ссылок на магазины:</strong>
+        <strong>העתקה מהירה של קישורים ישירים לחנויות האפליקציות:</strong>
         <div class="tech-btns" style="margin-top:6px;">
           <button type="button" style="background:#334155; color:#fff;" data-copy-link="authIos">🍏 Authenticator (App Store)</button>
           <button type="button" style="background:#334155; color:#fff;" data-copy-link="authAnd">🤖 Authenticator (Google Play)</button>
@@ -1228,7 +1229,7 @@
     if (copyLinkEl) {
       e.preventDefault();
       var key = copyLinkEl.getAttribute("data-copy-link");
-      copyText(LINKS[key], "Ссылка скопирована!");
+      copyText(LINKS[key], "הקישור הועתק בהצלחה! ✅");
       return;
     }
 
@@ -1238,7 +1239,7 @@
       var act = actEl.getAttribute("data-action");
       if (act === "home") goHome();
       else if (act === "toggle-tech") toggleTech();
-      else if (act === "copy-msg") copyText(document.getElementById("tOut").value, "Сообщение скопировано!");
+      else if (act === "copy-msg") copyText(document.getElementById("tOut").value, "ההודעה הועתקה בהצלחה! ✅");
       else if (act === "send-wa") sendWhatsApp();
       else if (act === "preview-client") previewClient();
       else if (act === "copy-user") copyText(state.user);
