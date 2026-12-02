@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>מדריך התקנה פשוט — Microsoft Authenticator & Outlook</title>
+<title>מדריך התקנה פשוט — Microsoft Authenticator &amp; Outlook</title>
 <style>
   :root {
     --blue: #0067b8;
@@ -11,7 +11,6 @@
     --blue-light: #eff6fc;
     --green: #107c41;
     --green-light: #e8f5ee;
-    --red: #d83b01;
     --bg: #f4f6f9;
     --card: #ffffff;
     --text: #1b1a19;
@@ -54,7 +53,7 @@
     padding: 6px 14px;
     border-radius: 999px;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 14px;
     white-space: nowrap;
   }
   .home-btn {
@@ -120,7 +119,6 @@
     cursor: pointer;
     white-space: nowrap;
   }
-  .copy-btn:active { transform: scale(0.97); }
   .section-hdr {
     margin: 26px 0 12px;
     padding-bottom: 8px;
@@ -131,7 +129,7 @@
   }
   .section-hdr h2 {
     margin: 0;
-    font-size: 23px;
+    font-size: 22px;
     color: #111;
   }
   .cards-grid {
@@ -159,7 +157,7 @@
   }
   .choice-card h3 {
     margin: 0;
-    font-size: 21px;
+    font-size: 20px;
     color: var(--blue-dark);
   }
   .choice-card p {
@@ -178,14 +176,14 @@
     background: var(--card);
     border: 2px solid var(--border);
     border-radius: 20px;
-    padding: 24px 20px;
+    padding: 22px 18px;
     box-shadow: 0 6px 24px rgba(0,0,0,0.06);
   }
   .dots-bar {
     display: flex;
     justify-content: center;
-    gap: 10px;
-    margin-bottom: 20px;
+    gap: 9px;
+    margin-bottom: 18px;
     flex-wrap: wrap;
   }
   .dot {
@@ -212,13 +210,13 @@
   }
   .step-title {
     margin: 0 0 10px;
-    font-size: 25px;
+    font-size: 24px;
     color: #111;
   }
   .step-desc {
-    font-size: 19px;
+    font-size: 18.5px;
     color: #2c2b29;
-    margin: 0 0 18px;
+    margin: 0 0 16px;
   }
   .toggle-row {
     display: flex;
@@ -233,7 +231,7 @@
     padding: 7px 14px;
     border-radius: 999px;
     font-weight: 700;
-    font-size: 14.5px;
+    font-size: 14px;
     cursor: pointer;
     color: var(--muted);
   }
@@ -242,12 +240,11 @@
     background: var(--blue-light);
     color: var(--blue-dark);
   }
-  /* Realistic Phone & PC Mockups */
   .mockup-stage {
     background: #eef2f6;
     border-radius: 18px;
-    padding: 20px 14px;
-    margin: 16px 0;
+    padding: 18px 12px;
+    margin: 14px 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -271,7 +268,7 @@
     direction: ltr;
   }
   .phone-body {
-    padding: 18px 15px;
+    padding: 18px 14px;
     font-size: 15.5px;
   }
   .pc-frame {
@@ -302,12 +299,12 @@
     flex: 1;
     font-family: Consolas, monospace;
   }
-  .pc-body { padding: 22px 20px; font-size: 16px; }
+  .pc-body { padding: 20px 18px; font-size: 16px; }
   .pulse-target {
     position: relative;
     border: 3px solid #ef4444 !important;
     border-radius: 12px;
-    padding: 11px 14px;
+    padding: 11px 13px;
     background: #fff5f5;
     font-weight: 800;
     color: #111;
@@ -351,6 +348,7 @@
     background: #34c759;
     border-radius: 999px;
     position: relative;
+    flex-shrink: 0;
   }
   .ios-switch::after {
     content: "";
@@ -367,7 +365,7 @@
     border-right: 5px solid #f59e0b;
     padding: 13px 15px;
     border-radius: 10px;
-    font-size: 16.5px;
+    font-size: 16px;
     margin: 14px 0;
   }
   .ok-box {
@@ -393,10 +391,10 @@
     background: var(--blue);
     color: #fff;
     text-decoration: none;
-    padding: 13px 20px;
+    padding: 13px 18px;
     border-radius: 12px;
     font-weight: 800;
-    font-size: 17px;
+    font-size: 16.5px;
     box-shadow: 0 4px 12px rgba(0,103,184,0.25);
   }
   .store-btn.green { background: var(--green); }
@@ -404,28 +402,30 @@
     background: #fff;
     border: 2px solid var(--border);
     border-radius: 14px;
-    padding: 12px;
+    padding: 10px;
     text-align: center;
-    font-size: 13.5px;
+    font-size: 13px;
     color: var(--muted);
   }
-  .qr-card img { display: block; margin: 0 auto 6px; width: 135px; height: 135px; }
+  .qr-card img { display: block; margin: 0 auto 6px; width: 130px; height: 130px; }
   .nav-btns {
     display: flex;
     justify-content: space-between;
-    gap: 12px;
-    margin-top: 24px;
-    padding-top: 18px;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 16px;
     border-top: 2px solid var(--bg);
+    flex-wrap: wrap;
   }
   .btn-next {
     flex: 1;
+    min-width: 190px;
     background: var(--blue);
     color: #fff;
     border: none;
     border-radius: 14px;
-    padding: 16px 20px;
-    font-size: 20px;
+    padding: 15px 18px;
+    font-size: 19px;
     font-weight: 800;
     cursor: pointer;
   }
@@ -435,8 +435,8 @@
     color: #1e293b;
     border: none;
     border-radius: 14px;
-    padding: 16px 20px;
-    font-size: 18px;
+    padding: 15px 18px;
+    font-size: 17px;
     font-weight: 700;
     cursor: pointer;
   }
@@ -452,9 +452,8 @@
     cursor: pointer;
     color: var(--blue-dark);
   }
-  /* Technician Panel (Russian, discreet at bottom) */
   .tech-wrap {
-    margin-top: 55px;
+    margin-top: 50px;
     text-align: center;
     direction: ltr;
   }
@@ -462,7 +461,7 @@
     background: transparent;
     border: 1px dashed #94a3b8;
     color: #64748b;
-    padding: 7px 14px;
+    padding: 8px 14px;
     border-radius: 8px;
     font-size: 13px;
     cursor: pointer;
@@ -516,4 +515,681 @@
 </header>
 
 <main class="container">
-  <div
+  <div id="tapBanner" class="tap-banner" style="display:none;"></div>
+
+  <!-- Static pre-rendered Home Screen so it ALWAYS displays immediately -->
+  <div id="homeSection">
+    <div style="background:#fff; border-radius:18px; padding:20px; border:1px solid var(--border); margin-bottom:20px;">
+      <h1 style="margin:0 0 8px; font-size:25px; color:var(--blue-dark);">ברוכים הבאים למדריך ההתקנה הקל 👋</h1>
+      <p style="margin:0; font-size:18px; color:var(--muted);">בחרו למטה את המכשיר שלכם ונעבור יחד צעד-אחר-צעד עם תמונות ברורות לכל כפתור:</p>
+    </div>
+
+    <div class="section-hdr">
+      <svg width="46" height="46" viewBox="0 0 64 64" style="flex-shrink:0; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.12));">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <path d="M22 25 V19 C22 13.5 26.5 9 32 9 C37.5 9 42 13.5 42 19 V25" fill="none" stroke="#005a9e" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M15 24 C15 22.3 16.3 21 18 21 H46 C47.7 21 49 22.3 49 24 V33 C49 44.5 41.2 52.2 32 55 C22.8 52.2 15 44.5 15 33 Z" fill="#0078d4"/>
+        <circle cx="32" cy="33" r="6" fill="#50e6ff"/>
+        <path d="M21 47.5 C23.2 42.5 27.2 40.5 32 40.5 C36.8 40.5 40.8 42.5 43 47.5 C39.8 50.8 36 53.2 32 54.6 C28 53.2 24.2 50.8 21 47.5 Z" fill="#50e6ff"/>
+      </svg>
+      <div>
+        <h2>חלק 1: הגדרת אימות דו-שלבי (Microsoft Authenticator)</h2>
+        <div style="font-size:15px; color:var(--muted);">אבטחת החשבון בטלפון ובמחשב</div>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <div class="choice-card" onclick="startFlow('auth_ios',0)">
+        <h3>🍏 יש לי אייפון (iPhone) + מחשב</h3>
+        <p>הורדת המאמת הרשמי לאייפון וחיבור מהיר מול מסך המחשב.</p>
+        <div class="card-cta">להתחלת המדריך לאייפון ←</div>
+      </div>
+
+      <div class="choice-card" onclick="startFlow('auth_and',0)">
+        <h3>🤖 סמסונג ומכשירים נוספים + מחשב</h3>
+        <p>מתאים ל-Samsung, Xiaomi, Redmi, Poco, OnePlus, Motorola, Oppo, Realme, Pixel ועוד.</p>
+        <div class="card-cta">להתחלת המדריך לאנדרואיד ←</div>
+      </div>
+
+      <div class="choice-card" onclick="startFlow('auth_pc',0)">
+        <h3>💻 הגדרה במחשב בלבד</h3>
+        <p>כבר הורדתם את Microsoft Authenticator לטלפון? עברו ישירות לחיבור במחשב.</p>
+        <div class="card-cta">לפתיחת השלבים במחשב ←</div>
+      </div>
+
+      <div class="choice-card" onclick="startFlow('auth_phone_only',0)">
+        <h3>📱 מהטלפון בלבד (ללא מחשב)</h3>
+        <p>אין לידכם מחשב? חיבור ישיר בתוך הטלפון עם הקוד הזמני (TAP) שקיבלתם.</p>
+        <div class="card-cta">להגדרה מהטלפון בלבד ←</div>
+      </div>
+    </div>
+
+    <div class="section-hdr" style="margin-top:36px;">
+      <svg width="46" height="46" viewBox="0 0 64 64" style="flex-shrink:0; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.12));">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <rect x="22" y="14" width="30" height="36" rx="4" fill="#28a8ea"/>
+        <path d="M22 26 L37 35 L52 26 V46 C52 48.2 50.2 50 48 50 H26 C23.8 50 22 48.2 22 46 Z" fill="#0078d4"/>
+        <rect x="11" y="20" width="24" height="24" rx="4" fill="#0364b8"/>
+        <circle cx="23" cy="32" r="6.5" fill="none" stroke="#ffffff" stroke-width="3.2"/>
+      </svg>
+      <div>
+        <h2>חלק 2: הגדרת המייל בטלפון — Microsoft Outlook (מומלץ!)</h2>
+        <div style="font-size:15px; color:var(--muted);">הורדת Outlook הרשמי + הגדרת כל ההרשאות באייפון ובאנדרואיד לקבלת מיילים חלקה</div>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <div class="choice-card" style="border-color:#93c5fd;" onclick="startFlow('out_ios',0)">
+        <h3>🍏 הגדרת Outlook באייפון (iPhone)</h3>
+        <p>הורדה מ-App Store, חיבור המייל ומתן כל ההרשאות הנדרשות בהגדרות האייפון (התראות, Face ID ורענון ברקע).</p>
+        <div class="card-cta" style="color:var(--green);">להגדרת Outlook באייפון ←</div>
+      </div>
+
+      <div class="choice-card" style="border-color:#93c5fd;" onclick="startFlow('out_and',0)">
+        <h3>🤖 הגדרת Outlook בסמסונג ואנדרואיד</h3>
+        <p>הורדה מ-Google Play, דילוג על Gmail אישי, אישור ב-Authenticator והגדרת סוללה והתראות שלא ייחסמו.</p>
+        <div class="card-cta" style="color:var(--green);">להגדרת Outlook באנדרואיד ←</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="wizardSection" style="display:none;"></div>
+
+  <!-- Discreet Technician Panel in Russian -->
+  <div class="tech-wrap">
+    <button class="tech-toggle" onclick="toggleTech()">🔧 Панель техника (TAP / Outlook / WhatsApp)</button>
+    <div id="techPanel" class="tech-panel">
+      <h3 style="margin:0 0 12px; color:#38bdf8;">Генератор персональной ссылки и сообщения клиенту</h3>
+      <div class="tech-grid">
+        <div>
+          <label>Email клиента (Microsoft 365):</label>
+          <input type="email" id="tEmail" placeholder="user@company.co.il" oninput="buildMsg()">
+        </div>
+        <div>
+          <label>Временный код TAP (на 60 мин):</label>
+          <input type="text" id="tTap" placeholder="Например: 84920194" oninput="buildMsg()">
+        </div>
+        <div>
+          <label>Телефон клиента для WhatsApp (необяз.):</label>
+          <input type="text" id="tPhone" placeholder="054-1234567" oninput="buildMsg()">
+        </div>
+        <div>
+          <label>Что нужно настроить клиенту:</label>
+          <select id="tMode" onchange="buildMsg()">
+            <option value="all">Полный комплект (2FA Authenticator + Почта Outlook)</option>
+            <option value="2fa">Только 2FA (Microsoft Authenticator)</option>
+            <option value="outlook">Только почта Microsoft Outlook на телефоне</option>
+          </select>
+        </div>
+      </div>
+      <label>Готовое сообщение на иврите (со ссылкой и скачиванием):</label>
+      <textarea id="tOut" rows="8" dir="rtl"></textarea>
+      <div class="tech-btns">
+        <button style="background:#38bdf8; color:#0f172a;" onclick="copyText(document.getElementById('tOut').value, 'Сообщение скопировано!')">📋 Скопировать сообщение</button>
+        <button style="background:#22c55e; color:#0f172a;" onclick="sendWhatsApp()">💬 Отправить в WhatsApp</button>
+        <button style="background:#f59e0b; color:#0f172a;" onclick="previewClient()">👁️ Проверить глазами клиента</button>
+      </div>
+      <div style="margin-top:14px; padding-top:12px; border-top:1px solid #334155; font-size:13px;">
+        <strong>Быстрое копирование прямых ссылок на магазины:</strong>
+        <div class="tech-btns" style="margin-top:6px;">
+          <button style="background:#334155; color:#fff;" onclick="copyText(LINKS.authIos, 'App Store Authenticator скопирован')">🍏 Authenticator (App Store)</button>
+          <button style="background:#334155; color:#fff;" onclick="copyText(LINKS.authAnd, 'Google Play Authenticator скопирован')">🤖 Authenticator (Google Play)</button>
+          <button style="background:#334155; color:#fff;" onclick="copyText(LINKS.outIos, 'App Store Outlook скопирован')">🍏 Outlook (App Store)</button>
+          <button style="background:#334155; color:#fff;" onclick="copyText(LINKS.outAnd, 'Google Play Outlook скопирован')">🤖 Outlook (Google Play)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+var LINKS = {
+  authIos: 'https://apps.apple.com/il/app/microsoft-authenticator/id983156458',
+  authAnd: 'https://play.google.com/store/apps/details?id=com.azure.authenticator',
+  outIos:  'https://apps.apple.com/il/app/microsoft-outlook/id951937596',
+  outAnd:  'https://play.google.com/store/apps/details?id=com.microsoft.office.outlook',
+  mfaUrl:  'https://aka.ms/mfasetup'
+};
+
+function iconAuth(size) {
+  size = size || 54;
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 64 64" style="flex-shrink:0; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.12));">' +
+    '<rect x="2" y="2" width="60" height="60" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<path d="M22 25 V19 C22 13.5 26.5 9 32 9 C37.5 9 42 13.5 42 19 V25" fill="none" stroke="#005a9e" stroke-width="5.5" stroke-linecap="round"/>' +
+    '<path d="M15 24 C15 22.3 16.3 21 18 21 H46 C47.7 21 49 22.3 49 24 V33 C49 44.5 41.2 52.2 32 55 C22.8 52.2 15 44.5 15 33 Z" fill="#0078d4"/>' +
+    '<circle cx="32" cy="33" r="6" fill="#50e6ff"/>' +
+    '<path d="M21 47.5 C23.2 42.5 27.2 40.5 32 40.5 C36.8 40.5 40.8 42.5 43 47.5 C39.8 50.8 36 53.2 32 54.6 C28 53.2 24.2 50.8 21 47.5 Z" fill="#50e6ff"/>' +
+    '</svg>';
+}
+
+function iconOutlook(size) {
+  size = size || 54;
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 64 64" style="flex-shrink:0; filter:drop-shadow(0 2px 5px rgba(0,0,0,0.12));">' +
+    '<rect x="2" y="2" width="60" height="60" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>' +
+    '<rect x="22" y="14" width="30" height="36" rx="4" fill="#28a8ea"/>' +
+    '<path d="M22 26 L37 35 L52 26 V46 C52 48.2 50.2 50 48 50 H26 C23.8 50 22 48.2 22 46 Z" fill="#0078d4"/>' +
+    '<rect x="11" y="20" width="24" height="24" rx="4" fill="#0364b8"/>' +
+    '<circle cx="23" cy="32" r="6.5" fill="none" stroke="#ffffff" stroke-width="3.2"/>' +
+    '</svg>';
+}
+
+var params = new URLSearchParams(window.location.search);
+var state = {
+  flow: null,
+  step: 0,
+  uiLang: 'he',
+  authMethod: 'tap',
+  user: params.get('user') || '',
+  tap: params.get('tap') || ''
+};
+
+function qrBlock(url, label) {
+  var qrSrc = 'https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=' + encodeURIComponent(url);
+  return '<div class="qr-card"><img src="' + qrSrc + '" alt="QR"><div>' + label + '</div></div>';
+}
+
+function copyText(txt, msg) {
+  if (!txt) return;
+  msg = msg || 'הועתק בהצלחה! ✅';
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(function() { alert(msg); }).catch(function() { fallbackCopy(txt, msg); });
+  } else {
+    fallbackCopy(txt, msg);
+  }
+}
+
+function fallbackCopy(txt, msg) {
+  var ta = document.createElement('textarea');
+  ta.value = txt;
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand('copy');
+  document.body.removeChild(ta);
+  alert(msg);
+}
+
+function renderBanner() {
+  var el = document.getElementById('tapBanner');
+  if (!state.user && !state.tap) { el.style.display = 'none'; return; }
+  el.style.display = 'block';
+  var html = '<h3>👋 שלום! הפרטים האישיים שלך להתחברות מוכנים כאן:</h3><div class="cred-grid">';
+  if (state.user) {
+    html += '<div class="cred-box"><div><div style="font-size:13.5px; color:#78350f;">כתובת המייל שלך:</div><div class="cred-val">' + state.user + '</div></div>' +
+      '<button class="copy-btn" onclick="copyText(state.user)">📋 העתק מייל</button></div>';
+  }
+  if (state.tap) {
+    html += '<div class="cred-box"><div><div style="font-size:13.5px; color:#78350f;">קוד גישה זמני (במקום סיסמה ל-60 דקות):</div><div class="cred-val">' + state.tap + '</div></div>' +
+      '<button class="copy-btn" onclick="copyText(state.tap)">📋 העתק קוד</button></div>';
+  }
+  html += '</div>';
+  el.innerHTML = html;
+}
+
+function langToggleBar() {
+  return '<div class="toggle-row">' +
+    '<button class="toggle-chip ' + (state.uiLang === 'he' ? 'active' : '') + '" onclick="setUiLang(\'he\')">🇮🇱 המסך אצלי בעברית</button>' +
+    '<button class="toggle-chip ' + (state.uiLang === 'en' ? 'active' : '') + '" onclick="setUiLang(\'en\')">🇺🇸 המסך אצלי באנגלית (English)</button>' +
+    '</div>';
+}
+
+function authModeBar() {
+  return '<div class="toggle-row">' +
+    '<button class="toggle-chip ' + (state.authMethod === 'tap' ? 'active' : '') + '" onclick="setAuthMethod(\'tap\')">🔑 קיבלתי קוד זמני מהטכנאי (ללא סיסמה)</button>' +
+    '<button class="toggle-chip ' + (state.authMethod === 'pass' ? 'active' : '') + '" onclick="setAuthMethod(\'pass\')">🔒 כניסה עם הסיסמה הרגילה שלי</button>' +
+    '</div>';
+}
+
+function setUiLang(l) { state.uiLang = l; render(); }
+function setAuthMethod(m) { state.authMethod = m; render(); }
+function goHome() { state.flow = null; state.step = 0; render(); window.scrollTo(0, 0); }
+function startFlow(f, s) { state.flow = f; state.step = s || 0; render(); window.scrollTo(0, 0); }
+
+function getFlows() {
+  var he = state.uiLang === 'he';
+  var dirAttr = he ? 'rtl' : 'ltr';
+  var emailSample = state.user || 'name@company.co.il';
+  var tapSample = state.tap || '84920194';
+
+  var pcSteps = [
+    {
+      title: 'פתיחת עמוד האבטחה במחשב וכניסה לחשבון',
+      desc: 'במחשב, לחצו על הכפתור הכחול למטה כדי לפתוח את עמוד ההגדרה של Microsoft, הקלידו את כתובת המייל שלכם והיכנסו:',
+      extraTop: '<div class="store-box"><a class="store-btn" href="' + LINKS.mfaUrl + '" target="_blank" rel="noopener">💻 לחצו כאן לפתיחת עמוד ההגדרה במחשב ↗</a></div>' + authModeBar(),
+      mockup: '<div class="pc-frame">' +
+        '<div class="pc-bar"><div class="pc-dots"><span></span><span></span><span></span></div><div class="pc-url">mysignins.microsoft.com/security-info</div></div>' +
+        '<div class="pc-body" dir="' + dirAttr + '">' +
+        '<div style="font-weight:800; color:#0067b8; margin-bottom:8px;">Microsoft</div>' +
+        '<div style="font-size:19px; font-weight:800; margin-bottom:10px;">' + (state.authMethod === 'tap' ? (he ? 'הזנת קוד גישה זמני' : 'Enter Temporary Access Pass') : (he ? 'הזנת סיסמה' : 'Enter password')) + '</div>' +
+        '<div class="mock-row" style="direction:ltr;">' + emailSample + '</div>' +
+        '<div class="mock-row" style="direction:ltr; font-family:monospace; font-weight:700;">' + (state.authMethod === 'tap' ? tapSample : '••••••••••') + '</div>' +
+        '<div class="pulse-target"><span>' + (he ? 'היכנס' : 'Sign in') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+        '</div></div>'
+    },
+    {
+      title: 'מעבר להגדרת האימות במחשב',
+      desc: 'יופיע חלון שאומר שצריך מידע נוסף כדי להגן על החשבון. לחצו על הכפתור הכחול "הבא" (Next):',
+      mockup: '<div class="pc-frame">' +
+        '<div class="pc-bar"><div class="pc-dots"><span></span><span></span><span></span></div><div class="pc-url">login.microsoftonline.com</div></div>' +
+        '<div class="pc-body" dir="' + dirAttr + '">' +
+        '<div style="font-weight:800; color:#0067b8;">Microsoft</div>' +
+        '<div style="font-size:18px; font-weight:800; margin:8px 0;">' + (he ? 'נדרש מידע נוסף' : 'More information required') + '</div>' +
+        '<p style="font-size:14.5px; color:#475569;">' + (he ? 'הארגון שלך זקוק למידע נוסף כדי לשמור על אבטחת החשבון' : 'Your organization needs more information to keep your account secure') + '</p>' +
+        '<div class="pulse-target"><span>' + (he ? 'הבא' : 'Next') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+        '</div></div>',
+      note: '<div class="warn-box">💡 אם במקום החלון הזה נפתח מסך בשם <b>מידע אבטחה (Security info)</b> — לחצו בו על <b>+ הוסף שיטת כניסה (+ Add sign-in method)</b> ובחרו <b>Microsoft Authenticator</b>.</div>'
+    },
+    {
+      title: 'אישור מסכי "הבא" עד להופעת הריבוע (QR)',
+      desc: 'לחצו במחשב על "הבא" (Next) פעמיים עד שתראו על מסך המחשב ריבוע שחור-לבן לסריקה (קוד QR). סרקו אותו מתוך האפליקציה בטלפון ורק אז לחצו "הבא":',
+      mockup: '<div class="pc-frame">' +
+        '<div class="pc-bar"><div class="pc-dots"><span></span><span></span><span></span></div><div class="pc-url">mysignins.microsoft.com</div></div>' +
+        '<div class="pc-body" dir="' + dirAttr + '">' +
+        '<div style="font-size:18px; font-weight:800; margin-bottom:8px;">Microsoft Authenticator</div>' +
+        '<div style="border:2px solid #cbd5e1; border-radius:10px; padding:12px; text-align:center; margin:10px 0;">' +
+        '<div style="font-size:40px; line-height:1;">🏁</div>' +
+        '<div style="font-size:14px; font-weight:700; margin-top:6px;">' + (he ? 'סרוק את קוד ה-QR באמצעות האפליקציה בטלפון' : 'Scan the QR code with the Authenticator app') + '</div></div>' +
+        '<div class="pulse-target"><span>' + (he ? 'הבא' : 'Next') + '</span><span class="click-tag">👈 אחרי הסריקה</span></div>' +
+        '</div></div>',
+      note: '<div class="warn-box">⚠️ <b>חשוב מאוד:</b> אל תסרקו את המסך עם המצלמה הרגילה של הטלפון! פותחים את <b>Microsoft Authenticator</b> בטלפון, לוחצים על <b>+</b> ← <b>חשבון בעבודה או בבית ספר</b> ← <b>סרוק קוד QR</b>, ורק אחרי הסריקה לוחצים במחשב על "הבא".</div>'
+    },
+    {
+      title: 'הקלדת 2 הספרות בטלפון — וסיימנו את האימות!',
+      desc: 'על מסך המחשב יופיעו עכשיו 2 ספרות גדולות (לדוגמה: 48). באותו רגע תקפוץ הודעה בטלפון — הקלידו בטלפון את 2 הספרות ולחצו "כן" (Yes):',
+      mockup: '<div class="pc-frame">' +
+        '<div class="pc-bar"><div class="pc-dots"><span></span><span></span><span></span></div><div class="pc-url">mysignins.microsoft.com</div></div>' +
+        '<div class="pc-body" style="text-align:center;" dir="' + dirAttr + '">' +
+        '<div style="font-size:17px; font-weight:800;">' + (he ? 'אשר את הכניסה בטלפון שלך — הקלד את המספר:' : 'Approve sign-in — enter the number shown:') + '</div>' +
+        '<div style="font-size:44px; font-weight:900; color:#0067b8; background:#eff6fc; display:inline-block; padding:8px 26px; border-radius:14px; margin:12px 0;">48</div>' +
+        '<div class="pulse-target" style="justify-content:center;"><span>📱 בטלפון: הקלידו את המספר ולחצו "' + (he ? 'כן' : 'Yes') + '"</span></div>' +
+        '</div></div>',
+      note: '<div class="ok-box">🎉 <b>מעולה! האימות הדו-שלבי מוגדר!</b> מומלץ מאוד להמשיך עכשיו להגדרת המייל באפליקציית <b>Microsoft Outlook</b> בטלפון:</div>' +
+        '<div class="store-box">' +
+        '<button class="store-btn green" style="border:none; cursor:pointer;" onclick="startFlow(\'out_ios\',0)">🍏 המשך להגדרת Outlook באייפון ←</button>' +
+        '<button class="store-btn green" style="border:none; cursor:pointer;" onclick="startFlow(\'out_and\',0)">🤖 המשך להגדרת Outlook בסמסונג ואנדרואיד ←</button>' +
+        '</div>'
+    }
+  ];
+
+  return {
+    auth_ios: {
+      label: 'אימות באייפון + מחשב',
+      steps: [
+        {
+          title: 'הורדת Microsoft Authenticator הרשמי לאייפון',
+          desc: 'לחצו על הכפתור או סרקו עם האייפון להורדת האפליקציה החינמית הרשמית מ-App Store. שימו לב לסמל המדויק (מנעול כחול עם דמות בפנים):',
+          extraTop: '<div class="store-box">' + iconAuth(64) +
+            '<a class="store-btn" href="' + LINKS.authIos + '" target="_blank" rel="noopener">🍏 הורדה מ-App Store לאייפון</a>' +
+            qrBlock(LINKS.authIos, 'סריקה מהירה לאייפון') + '</div>' +
+            '<div class="warn-box">⚠️ <b>זהירות מפרסומות:</b> האפליקציה של Microsoft היא <b>חינמית לגמרי!</b> אל תלחצו על תוצאה שכתוב לידה "ממומן / Sponsored" ואל תזינו פרטי אשראי.</div>',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:41</span><span>App Store</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="mock-row" style="opacity:0.55; text-decoration:line-through;"><span>❌ Sponsored — Authenticator Pro</span></div>' +
+            '<div class="pulse-target"><span class="icon-row">' + iconAuth(40) + '<span><b>Microsoft Authenticator</b><br><small>Microsoft Corporation • חינם</small></span></span><span class="click-tag">👈 הורד</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'פתיחת האפליקציה ואישור התראות באייפון (חשוב!)',
+          desc: 'פתחו את Microsoft Authenticator. האייפון ישאל האם לאפשר התראות — חובה ללחוץ על "אפשר" (Allow), אחרת לא תקבלו קודים לכניסה למייל! על מסכי הפרטיות לחצו "אני מסכים" ואז "דלג" (Skip):',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:41</span><span>iPhone</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="text-align:center; font-weight:800; margin-bottom:8px;">' + (he ? 'Authenticator רוצה לשלוח לך התראות' : 'Authenticator Would Like to Send You Notifications') + '</div>' +
+            '<div class="mock-row"><span>' + (he ? 'אל תאפשר' : 'Do Not Allow') + '</span></div>' +
+            '<div class="pulse-target"><span>✅ ' + (he ? 'אפשר' : 'Allow') + '</span><span class="click-tag">👈 חובה לאשר</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'בחירת "חשבון בעבודה או בבית ספר" ופתיחת הסורק',
+          desc: 'בתוך האפליקציה לחצו על סימן הפלוס (+) למעלה (או "הוסף חשבון"), בחרו "חשבון בעבודה או בבית ספר" (Work or school account) ואז "סרוק קוד QR" ואשרו גישה למצלמה:',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:41</span><span>Authenticator</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="font-weight:800; margin-bottom:8px;">' + (he ? 'הוסף חשבון (+)' : 'Add account (+)') + '</div>' +
+            '<div class="mock-row"><span>' + (he ? 'חשבון אישי' : 'Personal account') + '</span></div>' +
+            '<div class="pulse-target"><span>🏢 ' + (he ? 'חשבון בעבודה או בבית ספר' : 'Work or school account') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '<div class="pulse-target"><span>📷 ' + (he ? 'סרוק קוד QR' : 'Scan a QR code') + '</span><span class="click-tag">👈 ואז כאן</span></div>' +
+            '</div></div>',
+          note: '<div class="ok-box">מעולה! השאירו את מצלמת הסריקה פתוחה באייפון ולחצו למטה על <b>"עשיתי, המשך"</b> כדי לפתוח את הריבוע במחשב.</div>'
+        }
+      ].concat(pcSteps)
+    },
+
+    auth_and: {
+      label: 'אימות בסמסונג ואנדרואיד + מחשב',
+      steps: [
+        {
+          title: 'הורדת Microsoft Authenticator לסמסונג ואנדרואיד',
+          desc: 'מתאים לכל המכשירים (Samsung, Xiaomi, Redmi, Poco, OnePlus, Motorola, Oppo, Pixel ועוד). לחצו להורדה מ-Google Play ושימו לב לסמל המקורי:',
+          extraTop: '<div class="store-box">' + iconAuth(64) +
+            '<a class="store-btn" href="' + LINKS.authAnd + '" target="_blank" rel="noopener">🤖 הורדה מ-Google Play לאנדרואיד</a>' +
+            qrBlock(LINKS.authAnd, 'סריקה מהירה לאנדרואיד') + '</div>' +
+            '<div class="warn-box">⚠️ האפליקציה <b>חינמית לגמרי</b> מבית Microsoft Corporation. אל תתקינו אפליקציות ממומנות שמבקשות תשלום.</div>',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:15</span><span>Google Play</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span class="icon-row">' + iconAuth(40) + '<span><b>Microsoft Authenticator</b><br><small>Microsoft Corporation</small></span></span><span class="click-tag">👈 ' + (he ? 'התקן' : 'Install') + '</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'פתיחת האפליקציה ואישור התראות בטלפון',
+          desc: 'פתחו את האפליקציה. לחצו "אני מסכים" (I agree), אם קופצת בקשה לשלוח התראות — לחצו "אפשר" (Allow), ובמסך הבא לחצו "דלג" (Skip) בפינה העליונה:',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:16</span><span>Android</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="text-align:center; font-weight:800; margin-bottom:8px;">' + (he ? 'האם לאפשר ל-Authenticator לשלוח לך התראות?' : 'Allow Authenticator to send you notifications?') + '</div>' +
+            '<div class="pulse-target"><span>🔔 ' + (he ? 'אפשר' : 'Allow') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '<div class="mock-row"><span>' + (he ? 'אל תאפשר' : 'Do not allow') + '</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'בחירת "חשבון בעבודה או בבית ספר" ← "סרוק קוד QR"',
+          desc: 'לחצו על סימן ה-+ ("הוסף חשבון"), בחרו "חשבון בעבודה או בבית ספר" ואז "סרוק קוד QR" ואשרו גישה למצלמה ("בעת השימוש באפליקציה"):',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:17</span><span>Authenticator</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span>🏢 ' + (he ? 'חשבון בעבודה או בבית ספר' : 'Work or school account') + '</span><span class="click-tag">👈 1</span></div>' +
+            '<div class="pulse-target"><span>📷 ' + (he ? 'סרוק קוד QR' : 'Scan a QR code') + '</span><span class="click-tag">👈 2</span></div>' +
+            '</div></div>'
+        }
+      ].concat(pcSteps)
+    },
+
+    auth_pc: {
+      label: 'הגדרה במחשב',
+      steps: pcSteps
+    },
+
+    auth_phone_only: {
+      label: 'הגדרה מהטלפון בלבד (ללא מחשב)',
+      steps: [
+        {
+          title: 'הורדת Microsoft Authenticator לטלפון',
+          desc: 'אם אין לידכם מחשב, אפשר לחבר את האימות ישירות מהטלפון באמצעות הקוד הזמני (TAP) שקיבלתם! תחילה הורידו את האפליקציה הרשמית:',
+          extraTop: '<div class="store-box">' + iconAuth(60) +
+            '<a class="store-btn" href="' + LINKS.authIos + '" target="_blank" rel="noopener">🍏 הורדה לאייפון (App Store)</a>' +
+            '<a class="store-btn green" href="' + LINKS.authAnd + '" target="_blank" rel="noopener">🤖 הורדה לאנדרואיד (Google Play)</a></div>',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:20</span><span>Authenticator</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span>🔔 ' + (he ? 'אפשר התראות (Allow)' : 'Allow Notifications') + '</span><span class="click-tag">👈 חובה</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'לחיצה על "היכנס" (Sign in) במקום סריקת QR',
+          desc: 'פתחו את האפליקציה, לחצו על +, בחרו "חשבון בעבודה או בבית ספר", והפעם לחצו על האפשרות הראשונה — "היכנס" (Sign in):',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:21</span><span>Authenticator</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="font-weight:800; margin-bottom:8px;">' + (he ? 'חשבון בעבודה או בבית ספר' : 'Work or school account') + '</div>' +
+            '<div class="pulse-target"><span>🔑 ' + (he ? 'היכנס' : 'Sign in') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '<div class="mock-row"><span>' + (he ? 'סרוק קוד QR' : 'Scan a QR code') + '</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'הזנת המייל והקוד הזמני (TAP) — וסיימנו!',
+          desc: 'הקלידו או הדביקו את כתובת המייל שלכם ואת הקוד הזמני שקיבלתם מהטכנאי (או הסיסמה). החשבון יתחבר אוטומטית!',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:22</span><span>Microsoft</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="mock-row" style="direction:ltr;">' + emailSample + '</div>' +
+            '<div class="mock-row" style="direction:ltr; font-family:monospace; font-weight:800;">' + tapSample + '</div>' +
+            '<div class="pulse-target"><span>' + (he ? 'היכנס' : 'Sign in') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '</div></div>',
+          note: '<div class="ok-box">🎉 <b>האימות הופעל!</b> עכשיו לחצו למטה כדי להגדיר את המייל באפליקציית <b>Microsoft Outlook</b>:</div>' +
+            '<div class="store-box">' +
+            '<button class="store-btn green" style="border:none; cursor:pointer;" onclick="startFlow(\'out_ios\',0)">🍏 המשך ל-Outlook באייפון ←</button>' +
+            '<button class="store-btn green" style="border:none; cursor:pointer;" onclick="startFlow(\'out_and\',0)">🤖 המשך ל-Outlook באנדרואיד ←</button>' +
+            '</div>'
+        }
+      ]
+    },
+
+    out_ios: {
+      label: 'הגדרת Outlook באייפון (iPhone)',
+      steps: [
+        {
+          title: 'הורדת אפליקציית Microsoft Outlook הרשמית לאייפון',
+          desc: 'כדי שהמייל הארגוני יעבוד בצורה חלקה באייפון ללא ניתוקים ובעיות סיסמה, אנו משתמשים באפליקציית Microsoft Outlook הרשמית (ולא באפליקציית הדואר המובנית של אפל):',
+          extraTop: '<div class="store-box">' + iconOutlook(64) +
+            '<a class="store-btn" href="' + LINKS.outIos + '" target="_blank" rel="noopener">🍏 הורדת Microsoft Outlook מ-App Store</a>' +
+            qrBlock(LINKS.outIos, 'סריקה להורדת Outlook לאייפון') + '</div>' +
+            '<div class="warn-box">💡 האפליקציה חינמית לגמרי! חפשו את הסמל הכחול עם האות <b>O</b> ומעטפה.</div>',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:41</span><span>App Store</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span class="icon-row">' + iconOutlook(40) + '<span><b>Microsoft Outlook</b><br><small>Microsoft Corporation • חינם</small></span></span><span class="click-tag">👈 הורד</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'הזנת כתובת המייל של העבודה (ולא חשבון פרטי)',
+          desc: 'פתחו את Outlook. אם האפליקציה מזהה חשבון Gmail אישי ומציעה להוסיף אותו — לחצו על "דלג" (Skip)! לאחר מכן הקלידו את כתובת המייל של העבודה ולחצו על "הוסף חשבון":',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:42</span><span>Outlook</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="font-weight:800; margin-bottom:8px;">' + (he ? 'הוסף חשבון (Add Account)' : 'Add Account') + '</div>' +
+            '<div class="mock-row" style="font-size:13.5px;"><span>' + (he ? 'אם מוצג Gmail פרטי ← לחצו "דלג" (Skip)' : 'If personal Gmail is shown -> tap Skip') + '</span></div>' +
+            '<div class="mock-row" style="direction:ltr; font-weight:700; color:#0067b8;">' + emailSample + '</div>' +
+            '<div class="pulse-target"><span>📧 ' + (he ? 'הוסף חשבון' : 'Add Account') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'אישור הכניסה מול Authenticator ו-Face ID באייפון',
+          desc: 'אם האייפון שואל "Outlook רוצה לפתוח את Authenticator" — לחצו על "פתח" (Open)! הזינו קוד זמני (או סיסמה), ואם מופיעות 2 ספרות על המסך — הקלידו אותן ב-Authenticator ואשרו עם Face ID או קוד נעילה של האייפון:',
+          extraTop: authModeBar(),
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:43</span><span>iPhone</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="text-align:center; font-weight:800; margin-bottom:8px;">' + (he ? 'Outlook רוצה לפתוח את Authenticator' : 'Outlook wants to open Authenticator') + '</div>' +
+            '<div class="pulse-target"><span>🔓 ' + (he ? 'פתח (Open)' : 'Open') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '<div class="mock-row"><span>🔢 ' + (he ? 'הקלידו את 2 הספרות ולחצו "כן" (Yes) + Face ID' : 'Enter the 2 digits, tap Yes + Face ID') + '</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'דילוג על חשבון נוסף ואישור התראות באייפון!',
+          desc: 'כאשר Outlook שואל "האם להוסיף חשבון נוסף?" — לחצו על "אולי אחר כך" (Maybe Later). מיד לאחר מכן יקפוץ חלון של האייפון לגבי התראות — חובה ללחוץ על "אפשר" (Allow) כדי שתשמעו כשמגיע מייל חדש!',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:44</span><span>Outlook</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span>⏭️ ' + (he ? 'אולי אחר כך (לא להוסיף עוד חשבון)' : 'Maybe Later') + '</span><span class="click-tag">👈 1</span></div>' +
+            '<hr style="border:none; border-top:1px dashed #cbd5e1; margin:12px 0;">' +
+            '<div style="text-align:center; font-weight:800; margin-bottom:6px;">' + (he ? 'Outlook רוצה לשלוח לך התראות' : 'Outlook Would Like to Send You Notifications') + '</div>' +
+            '<div class="pulse-target"><span>🔔 ' + (he ? 'אפשר (Allow)' : 'Allow') + '</span><span class="click-tag">👈 2 (חשוב!)</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'בדיקת הרשאות בהגדרות האייפון (שמיילים יגיעו תמיד!)',
+          desc: 'באייפון חשוב לוודא שהמערכת לא חוסמת את Outlook ברקע או בגלישה סלולרית. אם מיילים או התראות מתעכבים, היכנסו באייפון אל: הגדרות (Settings ⚙️) ← גללו למטה ל-"יישומים" (Apps) ← בחרו Outlook וודאו שהמתגים הבאים דולקים בירוק:',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>9:45</span><span>⚙️ הגדרות אייפון</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="font-weight:800; margin-bottom:10px;">⚙️ ' + (he ? 'הגדרות ← יישומים ← Outlook' : 'Settings → Apps → Outlook') + '</div>' +
+            '<div class="pulse-target"><span>🔔 ' + (he ? 'התראות (פעיל)' : 'Notifications (Allow)') + '</span><span class="ios-switch"></span></div>' +
+            '<div class="pulse-target"><span>🔄 ' + (he ? 'רענון יישומים ברקע' : 'Background App Refresh') + '</span><span class="ios-switch"></span></div>' +
+            '<div class="pulse-target"><span>📶 ' + (he ? 'נתונים סלולריים' : 'Cellular / Mobile Data') + '</span><span class="ios-switch"></span></div>' +
+            '</div></div>',
+          note: '<details class="faq"><summary>❓ האייפון עדיין מקפיץ הודעה "הזן סיסמה עבור Exchange" באפליקציה הישנה?</summary>' +
+            '<p style="margin:8px 0 0; font-size:16px;">זה קורה רק אם המייל היה מוגדר בעבר באפליקציית "דואר" (Mail) הישנה של אפל. כדי להפסיק את ההודעה: היכנסו באייפון ל-<b>הגדרות ⚙️ ← יישומים (Apps) ← דואר (Mail) ← חשבונות דואר (Mail Accounts)</b>, לחצו על חשבון העבודה הישן ובחרו <b>מחק חשבון</b> (המיילים שמורים ב-Outlook!).</p></details>'
+        }
+      ]
+    },
+
+    out_and: {
+      label: 'הגדרת Outlook בסמסונג ואנדרואיד',
+      steps: [
+        {
+          title: 'הורדת Microsoft Outlook מ-Google Play',
+          desc: 'לחצו על הכפתור או סרקו להורדת האפליקציה הרשמית והחינמית של Microsoft Outlook לטלפון שלכם (Samsung, Xiaomi, Redmi, OnePlus, Oppo, Motorola ועוד):',
+          extraTop: '<div class="store-box">' + iconOutlook(64) +
+            '<a class="store-btn green" href="' + LINKS.outAnd + '" target="_blank" rel="noopener">🤖 הורדת Microsoft Outlook מ-Google Play</a>' +
+            qrBlock(LINKS.outAnd, 'סריקה להורדת Outlook לאנדרואיד') + '</div>',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:30</span><span>Google Play</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span class="icon-row">' + iconOutlook(40) + '<span><b>Microsoft Outlook</b><br><small>Microsoft Corporation</small></span></span><span class="click-tag">👈 ' + (he ? 'התקן' : 'Install') + '</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'דילוג על Gmail הפרטי והזנת מייל העבודה',
+          desc: 'שימו לב למלכודת נפוצה באנדרואיד! כשפותחים את Outlook ולוחצים "הוסף חשבון", המכשיר מציע אוטומטית עם סימן V את ה-Gmail הפרטי שלכם. בטלו את הסימון או לחצו על "דלג" (Skip), ואז הקלידו את כתובת המייל של העבודה:',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:31</span><span>Outlook</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="font-weight:800; margin-bottom:6px;">' + (he ? 'נמצאו חשבונות גוגל במכשיר' : 'Google Accounts Found') + '</div>' +
+            '<div class="pulse-target"><span>⏭️ ' + (he ? 'בטלו V מ-Gmail ולחצו "דלג"' : 'Uncheck Gmail & tap Skip') + '</span><span class="click-tag">👈 1</span></div>' +
+            '<div class="mock-row" style="direction:ltr; font-weight:700; color:#0067b8;">' + emailSample + '</div>' +
+            '<div class="pulse-target"><span>➡️ ' + (he ? 'המשך (Continue)' : 'Continue') + '</span><span class="click-tag">👈 2</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'הזנת קוד זמני (או סיסמה) ואישור 2 הספרות',
+          desc: 'הזינו את הקוד הזמני (TAP) שקיבלתם מהטכנאי (או את הסיסמה הרגילה). לאחר מכן יוצגו 2 ספרות — אשרו אותן באפליקציית Authenticator עם טביעת אצבע או קוד הפתיחה של הטלפון:',
+          extraTop: authModeBar(),
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:32</span><span>Microsoft</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="mock-row" style="direction:ltr; font-family:monospace; font-weight:800;">' + (state.authMethod === 'tap' ? tapSample : '••••••••••') + '</div>' +
+            '<div class="pulse-target"><span>🔑 ' + (he ? 'היכנס ואשר 2 ספרות ב-Authenticator' : 'Sign in & approve 2 digits') + '</span><span class="click-tag">👈 אשרו</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: '"אולי אחר כך" ואישור אבטחת ארגון (אם מופיע)',
+          desc: 'כאשר האפליקציה שואלת "האם להוסיף חשבון נוסף?" — לחצו על "אולי אחר כך" (Maybe Later). אם מופיעה הודעת אבטחה של הארגון ("הפעל מנהל מכשיר / Activate device admin") — לחצו על "הפעל" (Activate) כדי שהמיילים יסתנכרנו:',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:33</span><span>Outlook</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div class="pulse-target"><span>⏭️ ' + (he ? 'אולי אחר כך (Maybe Later)' : 'Maybe Later') + '</span><span class="click-tag">👈 לחצו כאן</span></div>' +
+            '<div class="mock-row"><span>🛡️ ' + (he ? 'אם מופיע "הפעל מנהל מכשיר" ← לחצו "הפעל"' : 'If Activate device admin appears -> tap Activate') + '</span></div>' +
+            '</div></div>'
+        },
+        {
+          title: 'אישור התראות ומניעת "חיסכון סוללה" בסמסונג ושיאומי!',
+          desc: 'קודם כל אשרו ל-Outlook לשלוח התראות ("אפשר / Allow"). בנוסף, במכשירי סמסונג ושיאומי מערכת חיסכון הסוללה לפעמים "מרדימה" את המייל! כדי שמיילים יגיעו מיד בזמן אמת: לחצו לחיצה ארוכה על סמל Outlook ← לחצו על ה-ⓘ (פרטי יישום / App info) ← סוללה (Battery) ← בחרו "ללא הגבלה" (Unrestricted):',
+          mockup: '<div class="phone-frame"><div class="phone-notch"><span>10:35</span><span>ⓘ פרטי יישום</span></div>' +
+            '<div class="phone-body" dir="' + dirAttr + '">' +
+            '<div style="font-weight:800; margin-bottom:8px;">ⓘ ' + (he ? 'פרטי יישום (App info) ← Outlook' : 'App info → Outlook') + '</div>' +
+            '<div class="pulse-target"><span>🔔 ' + (he ? 'התראות: מופעל (Allowed)' : 'Notifications: Allowed') + '</span><span class="click-tag">👈 פעיל</span></div>' +
+            '<div class="pulse-target"><span>🔋 ' + (he ? 'סוללה: ללא הגבלה (Unrestricted)' : 'Battery: Unrestricted') + '</span><span class="click-tag">👈 מומלץ!</span></div>' +
+            '</div></div>',
+          note: '<div class="ok-box">🎉 <b>הכל מוכן!</b> תיבת הדואר שלכם ב-Microsoft Outlook והאימות הדו-שלבי מוגדרים ופעילים בטלפון!</div>'
+        }
+      ]
+    }
+  };
+}
+
+function renderWizard() {
+  var flows = getFlows();
+  var currentFlow = flows[state.flow];
+  if (!currentFlow) return goHome();
+
+  var total = currentFlow.steps.length;
+  var idx = state.step;
+  var s = currentFlow.steps[idx];
+
+  document.getElementById('homeSection').style.display = 'none';
+  var wiz = document.getElementById('wizardSection');
+  wiz.style.display = 'block';
+
+  var badge = document.getElementById('stepBadge');
+  badge.style.display = 'inline-block';
+  badge.textContent = 'שלב ' + (idx + 1) + ' מתוך ' + total + ' • ' + currentFlow.label;
+  document.getElementById('homeBtn').style.display = 'inline-block';
+
+  var dotsHtml = '<div class="dots-bar">';
+  for (var i = 0; i < total; i++) {
+    var cls = i === idx ? 'dot active' : (i < idx ? 'dot done' : 'dot');
+    dotsHtml += '<button class="' + cls + '" onclick="startFlow('' + state.flow + '', ' + i + ')">' + (i + 1) + '</button>';
+  }
+  dotsHtml += '</div>';
+
+  var isLast = idx === total - 1;
+  var prevBtn = idx > 0
+    ? '<button class="btn-prev" onclick="startFlow('' + state.flow + '', ' + (idx - 1) + ')">➡️ חזרה לשלב הקודם</button>'
+    : '<button class="btn-prev" onclick="goHome()">🏠 חזרה למסך הראשי</button>';
+  var nextBtn = !isLast
+    ? '<button class="btn-next" onclick="startFlow('' + state.flow + '', ' + (idx + 1) + ')">עשיתי, המשך לשלב ' + (idx + 2) + ' ⬅️</button>'
+    : '<button class="btn-next green" onclick="goHome()">✅ סיימתי! חזרה למסך הראשי</button>';
+
+  wiz.innerHTML = '<div class="wizard-box">' +
+    dotsHtml +
+    '<h2 class="step-title">שלב ' + (idx + 1) + ': ' + s.title + '</h2>' +
+    '<p class="step-desc">' + s.desc + '</p>' +
+    (s.extraTop || '') +
+    '<div class="mockup-stage">' + langToggleBar() + s.mockup + '</div>' +
+    (s.note || '') +
+    '<div class="nav-btns">' + prevBtn + nextBtn + '</div>' +
+    '</div>';
+}
+
+function render() {
+  renderBanner();
+  if (!state.flow) {
+    document.getElementById('stepBadge').style.display = 'none';
+    document.getElementById('homeBtn').style.display = 'none';
+    document.getElementById('wizardSection').style.display = 'none';
+    document.getElementById('homeSection').style.display = 'block';
+  } else {
+    renderWizard();
+  }
+}
+
+function toggleTech() {
+  var p = document.getElementById('techPanel');
+  p.style.display = p.style.display === 'block' ? 'none' : 'block';
+  buildMsg();
+}
+
+function getBaseUrl() {
+  return window.location.origin + window.location.pathname;
+}
+
+function buildPersonalLink() {
+  var u = document.getElementById('tEmail').value.trim();
+  var t = document.getElementById('tTap').value.trim();
+  var q = new URLSearchParams();
+  if (u) q.set('user', u);
+  if (t) q.set('tap', t);
+  var qs = q.toString();
+  return getBaseUrl() + (qs ? '?' + qs : '');
+}
+
+function buildMsg() {
+  var u = document.getElementById('tEmail').value.trim();
+  var t = document.getElementById('tTap').value.trim();
+  var mode = document.getElementById('tMode').value;
+  var link = buildPersonalLink();
+
+  var lines = ['שלום רב,'];
+  if (mode === 'all') {
+    lines.push('מצורף מדריך אינטראקטיבי פשוט (צעד-אחר-צעד עם תמונות) להגדרת אימות דו-שלבי והגדרת המייל באפליקציית Microsoft Outlook בטלפון:');
+  } else if (mode === '2fa') {
+    lines.push('מצורף מדריך אינטראקטיבי פשוט (צעד-אחר-צעד) להגדרת אימות דו-שלבי (Microsoft Authenticator):');
+  } else {
+    lines.push('מצורף מדריך אינטראקטיבי פשוט להגדרת המייל באפליקציית Microsoft Outlook בטלפון:');
+  }
+  lines.push('👉 ' + link);
+  lines.push('');
+  if (u) lines.push('📧 כתובת המייל שלך: ' + u);
+  if (t) lines.push('🔑 קוד גישה זמני (במקום סיסמה ל-60 דקות הקרובות): ' + t);
+  lines.push('');
+  if (mode === 'all' || mode === '2fa') {
+    lines.push('📲 הורדת Microsoft Authenticator הרשמי:');
+    lines.push('• לאייפון (App Store): ' + LINKS.authIos);
+    lines.push('• לאנדרואיד (Google Play): ' + LINKS.authAnd);
+    lines.push('');
+  }
+  if (mode === 'all' || mode === 'outlook') {
+    lines.push('📨 הורדת Microsoft Outlook הרשמי:');
+    lines.push('• לאייפון (App Store): ' + LINKS.outIos);
+    lines.push('• לאנדרואיד (Google Play): ' + LINKS.outAnd);
+  }
+  document.getElementById('tOut').value = lines.join('\n');
+}
+
+function sendWhatsApp() {
+  buildMsg();
+  var phone = document.getElementById('tPhone').value.replace(/\D/g, '');
+  if (phone.indexOf('0') === 0) phone = '972' + phone.slice(1);
+  var text = encodeURIComponent(document.getElementById('tOut').value);
+  var url = phone ? ('https://wa.me/' + phone + '?text=' + text) : ('https://wa.me/?text=' + text);
+  window.open(url, '_blank');
+}
+
+function previewClient() {
+  state.user = document.getElementById('tEmail').value.trim();
+  state.tap = document.getElementById('tTap').value.trim();
+  state.flow = null;
+  state.step = 0;
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+document.getElementById('tEmail').value = state.user;
+document.getElementById('tTap').value = state.tap;
+render();
+</script>
+</body>
+</html>
